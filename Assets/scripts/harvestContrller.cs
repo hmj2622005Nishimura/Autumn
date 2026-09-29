@@ -12,7 +12,7 @@ public class harvestContrller : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if(Mouse.current.leftButton.wasPressedThisFrame)
+        if (Mouse.current.leftButton.wasPressedThisFrame)
         {
             GetComponent<GameCon>().HarvestUpper();
         }
